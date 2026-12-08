@@ -19,3 +19,8 @@ node_modules/
 .env.local
 .env.*.local
 .netlify/
+
+# Private guest guides. Email these with the booking confirmation. Do not commit.
+Raystown Guide.pdf
+*Guide.pdf
+*guide.pdf
