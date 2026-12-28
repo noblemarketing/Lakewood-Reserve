@@ -2110,30 +2110,57 @@ select.hero-booking-input {
 main > section.host-trust-bar {
   background: #efeae1;
   border-block: 1px solid rgba(28, 35, 32, 0.08);
-  padding-block: clamp(1.1rem, 3vw, 1.5rem);
+  padding-block: clamp(1.25rem, 3vw, 1.8rem);
 }
 
-.host-trust-bar-inner {
+.host-trust-stats {
   display: grid;
-  gap: 0.35rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.host-trust-stats li {
+  display: grid;
+  justify-items: center;
+  gap: 0.28rem;
   text-align: center;
 }
 
-.host-trust-bar-line,
-.host-trust-bar-hosts {
-  margin: 0 auto;
-  max-width: 62ch;
+.host-trust-icon {
+  width: 1.7rem;
+  height: 1.7rem;
+  display: inline-grid;
+  place-items: center;
 }
 
-.host-trust-bar-line {
-  font-size: 0.92rem;
-  letter-spacing: 0.03em;
+.host-trust-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke: #b59773;
+  fill: none;
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.host-trust-value {
+  margin: 0;
   color: var(--color-dark);
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
 }
 
-.host-trust-bar-hosts {
-  font-size: 0.82rem;
+.host-trust-label {
+  margin: 0;
+  max-width: 16ch;
   color: #4a524f;
+  font-size: 0.78rem;
+  line-height: 1.35;
 }
 
 .hero-content .eyebrow {
@@ -2149,10 +2176,16 @@ main > section.host-trust-bar {
     font-size: clamp(0.62rem, 2.65vw, 0.78rem);
     line-height: 1.2;
   }
+}
 
-  .host-trust-bar-line,
-  .host-trust-bar-hosts {
-    max-width: 34ch;
+@media (min-width: 768px) {
+  .host-trust-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem 1.4rem;
+  }
+
+  .host-trust-label {
+    max-width: 18ch;
   }
 }
 
