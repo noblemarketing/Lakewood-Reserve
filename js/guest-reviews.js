@@ -23,7 +23,7 @@
       rating: 5,
       dateLabel: "October 2026",
       text:
-        "Dan created a peaceful stay from the moment we entered the home. There were so many welcoming details inside the house. The outside offered a relaxing hot tub and sauna which we used and loved!! We cooked our dinner over the outside fire pit under an amazing sky of stars. We will definitely be back to visit and enjoy more hiking and hot tub soaking. Thank you.",
+        "The hosts created a peaceful stay from the moment we entered the home. There were so many welcoming details inside the house. The outside offered a relaxing hot tub and sauna which we used and loved!! We cooked our dinner over the outside fire pit under an amazing sky of stars. We will definitely be back to visit and enjoy more hiking and hot tub soaking. Thank you.",
     },
     {
       property: "apex",
@@ -170,7 +170,7 @@
       rating: 5,
       dateLabel: "October 2026",
       text:
-        "Wow Dan's place was clean and tranquil. It was perfect for the three of us to get away and have access to the lake for boating this weekend. We loved the front porch, the fire pit and the layout inside. The beds were super comfortable and the whole place felt like home. We'll definitely be back!",
+        "Wow this place was clean and tranquil. It was perfect for the three of us to get away and have access to the lake for boating this weekend. We loved the front porch, the fire pit and the layout inside. The beds were super comfortable and the whole place felt like home. We'll definitely be back!",
     },
     {
       property: "anchor-28",
@@ -217,7 +217,7 @@
       rating: 5,
       dateLabel: "August 2026",
       text:
-        "Our stay at Anchor Twenty Eight was delightful. The location is great, private and inviting. The house is just as in the pictures; new, clean, functional and comfortable. It is nicely appointed with all the important \"stuff\". The homeowners were very thoughtful in outfitting the house. We thoroughly enjoyed the screened-in porch; the best part about the house. Coffee in the morning, watching the storms roll through in the afternoons, dinner and a glass of wine in the evenings... and no bugs! A very nice extension to the main living space. Although we were not there to take advantage of Raystown Lake, we were close to the Allegrippis mountain biking trail system which was the activity for the weekend... and only 30 minutes from the house. I'm sure the lake would provide even more options. Given the heat, we were not able to take advantage of the sauna, but I would imagine in the Fall that would be very nice too. We'll be back! Thanks Dan!!",
+        "Our stay at Anchor Twenty Eight was delightful. The location is great, private and inviting. The house is just as in the pictures; new, clean, functional and comfortable. It is nicely appointed with all the important \"stuff\". The homeowners were very thoughtful in outfitting the house. We thoroughly enjoyed the screened-in porch; the best part about the house. Coffee in the morning, watching the storms roll through in the afternoons, dinner and a glass of wine in the evenings... and no bugs! A very nice extension to the main living space. Although we were not there to take advantage of Raystown Lake, we were close to the Allegrippis mountain biking trail system which was the activity for the weekend... and only 30 minutes from the house. I'm sure the lake would provide even more options. Given the heat, we were not able to take advantage of the sauna, but I would imagine in the Fall that would be very nice too. We'll be back! Thank you!!",
     },
     {
       property: "anchor-28",
@@ -227,7 +227,7 @@
       rating: 5,
       dateLabel: "August 2026",
       text:
-        "This house is amazing. The photos depict the house and the grounds perfectly. It was nestled in the woods with a firepit and a sauna for your use only. It was fun to sit in the loft, but my favorite part was the large screened in porch. We had a rainy day and the peacefulness of listening to the rain on the roof and watching it in the trees was perfect. Cleanliness and having everything you could need seems to be a top priority for Dan. Even though this house is small, you don't feel squished in it at all. There was much more room than I expected with all the amenities needed. The lake really is only minutes away too. I really enjoyed my stay and will gladly return.",
+        "This house is amazing. The photos depict the house and the grounds perfectly. It was nestled in the woods with a firepit and a sauna for your use only. It was fun to sit in the loft, but my favorite part was the large screened in porch. We had a rainy day and the peacefulness of listening to the rain on the roof and watching it in the trees was perfect. Cleanliness and having everything you could need seems to be a top priority for the hosts. Even though this house is small, you don't feel squished in it at all. There was much more room than I expected with all the amenities needed. The lake really is only minutes away too. I really enjoyed my stay and will gladly return.",
     },
     {
       property: "anchor-28",
@@ -267,7 +267,7 @@
       rating: 5,
       dateLabel: "July 2026",
       text:
-        "We had such a great stay here with our family. It was exactly as pictured. We came with our two young kids and it ended up being the perfect mix of adventure and downtime. The space itself is really impressive. It feels simple and minimal in a very intentional way, but somehow still has every essential you could possibly need. That's not easy to pull off. Everything felt thoughtful and polished. It was so clean and exactly how it was described in the listing (maybe even better!) Our kids loved being outside and having space to explore. We cooked hot dogs and hamburgers over the fire which has an awesome grill to put over the pit. The location felt private and peaceful, but close enough to everything we wanted to do. It gave us some really good family time without needing to plan every second. Dan, Aubrey, and their team were great. Super helpful and responsive! We would love to come back",
+        "We had such a great stay here with our family. It was exactly as pictured. We came with our two young kids and it ended up being the perfect mix of adventure and downtime. The space itself is really impressive. It feels simple and minimal in a very intentional way, but somehow still has every essential you could possibly need. That's not easy to pull off. Everything felt thoughtful and polished. It was so clean and exactly how it was described in the listing (maybe even better!) Our kids loved being outside and having space to explore. We cooked hot dogs and hamburgers over the fire which has an awesome grill to put over the pit. The location felt private and peaceful, but close enough to everything we wanted to do. It gave us some really good family time without needing to plan every second. The host team was great. Super helpful and responsive! We would love to come back",
     },
     {
       property: "anchor-28",
