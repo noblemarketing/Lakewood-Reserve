@@ -37,16 +37,16 @@ main > section.hero-booking-strip {
 }
 
 .site-header {
-  position: absolute;
+  position: fixed;
   inset: 0 0 auto 0;
   z-index: 900;
-  transition: none;
+  transition: background-color 180ms ease, box-shadow 180ms ease;
 }
 
 .site-header.scrolled {
-  background: transparent;
-  border-bottom: 0;
-  box-shadow: none;
+  background: rgba(28, 35, 32, 0.94);
+  border-bottom: 1px solid rgba(253, 250, 245, 0.08);
+  box-shadow: 0 10px 28px rgba(16, 22, 20, 0.18);
 }
 
 .site-nav {

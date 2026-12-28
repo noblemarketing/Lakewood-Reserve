@@ -8,6 +8,16 @@
     {
       property: "apex",
       propertyLabel: "The Apex",
+      name: "Nicholas",
+      location: "",
+      rating: 5,
+      dateLabel: "December 2026",
+      text:
+        "We had a great stay at the Apex! The hosts were very informative and responsive. They left perfect directions and arrival was easy. The booklet left in the house had great recommendations for hikes and food nearby. The location was very private with zero outside noise which was great for a relaxing weekend. The sauna worked amazing as well as the fire pit and wood burning hot tub. The hosts left some starter logs which worked great even with little experience. Overall we had an amazing weekend and would return!",
+    },
+    {
+      property: "apex",
+      propertyLabel: "The Apex",
       name: "Michael",
       location: "Alburtis, Pennsylvania",
       rating: 5,

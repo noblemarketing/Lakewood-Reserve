@@ -4,8 +4,12 @@ const mobileMenu = document.querySelector("#mobile-menu");
 const mobileLinks = mobileMenu ? mobileMenu.querySelectorAll("a") : [];
 
 if (header) {
-  // Keep the header in a persistent hero-overlay style.
-  header.classList.remove("scrolled");
+  const syncHeaderState = () => {
+    header.classList.toggle("scrolled", window.scrollY > 24);
+  };
+
+  syncHeaderState();
+  window.addEventListener("scroll", syncHeaderState, { passive: true });
 }
 
 function closeMobileMenu() {
