@@ -26,13 +26,13 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/css/reset.css">
   <link rel="stylesheet" href="/css/variables.css?v=17">
   <link rel="stylesheet" href="/css/typography.css">
   <link rel="stylesheet" href="/css/layout.css?v=41">
-  <link rel="stylesheet" href="/css/components.css?v=41">
+  <link rel="stylesheet" href="/css/components.css?v=43">
   <link rel="stylesheet" href="/css/lodgify.css">
   <link rel="icon" type="image/png" href="/assets/icons/footer-mark-asset-1.png">
 </head>
@@ -125,89 +125,52 @@
       </div>
     </section>
 
-    <section class="apex-showcase section-fade" aria-labelledby="apex-room-exterior">
+    <section class="apex-showcase section-fade" aria-labelledby="apex-gallery-title">
       <div class="section-inner">
-        <header class="apex-showcase-room" id="apex-room-exterior">
-          <h2>Exterior</h2>
-          <p>Modern sleek A-frame with light wood accents and windows peering through to the stunning, private, wooded scenery.</p>
+        <header class="apex-showcase-room">
+          <h2 id="apex-gallery-title">Photo gallery</h2>
+          <p>One slideshow of The Apex, from the A-frame exterior to the sauna, hot tub, and fire pit.</p>
         </header>
         <div
-          class="apex-carousel"
-          data-apex-carousel="exterior"
-          data-apex-carousel-label="The Apex exterior"
+          class="property-slideshow"
+          data-property-slideshow
+          data-gallery-manifest-id="apex-gallery-manifest"
+          data-gallery-label="The Apex"
         ></div>
       </div>
     </section>
 
-    <section class="apex-showcase section-fade" aria-labelledby="apex-room-bedroom">
+    <section class="apex-showcase section-fade" aria-labelledby="apex-rooms-title">
       <div class="section-inner">
-        <header class="apex-showcase-room" id="apex-room-bedroom">
-          <h2>Bedroom</h2>
-          <p>The master bedroom has a king-sized bed—a quiet retreat after lake days, with soft light, comfortable layers, and space to truly switch off.</p>
+        <header class="apex-showcase-room">
+          <h2 id="apex-rooms-title">Inside and out</h2>
         </header>
-        <div
-          class="apex-carousel"
-          data-apex-carousel="bedroom"
-          data-apex-carousel-label="The Apex bedroom"
-        ></div>
-      </div>
-    </section>
-
-    <section class="apex-showcase section-fade" aria-labelledby="apex-room-bath">
-      <div class="section-inner">
-        <header class="apex-showcase-room" id="apex-room-bath">
-          <h2>Bathroom</h2>
-          <p>Clean finishes and thoughtful touches that keep the tiny home feeling spa-simple, not cluttered.</p>
-        </header>
-        <div
-          class="apex-carousel"
-          data-apex-carousel="bathroom"
-          data-apex-carousel-label="The Apex bathroom"
-        ></div>
-      </div>
-    </section>
-
-    <section class="apex-showcase section-fade" aria-labelledby="apex-room-living">
-      <div class="section-inner">
-        <header class="apex-showcase-room" id="apex-room-living">
-          <h2>Living Room</h2>
-          <p>Open living space with natural materials, soft light, and views into the trees. In the living area, a pull-out queen sofa opens into a queen bed for two—handy for groups, and separate from the king-sized bed in the master bedroom.</p>
-        </header>
-        <div
-          class="apex-carousel"
-          data-apex-carousel="living-room"
-          data-apex-carousel-label="The Apex living room"
-        ></div>
-      </div>
-    </section>
-
-    <section class="apex-showcase section-fade" aria-labelledby="apex-room-kitchen">
-      <div class="section-inner">
-        <header class="apex-showcase-room" id="apex-room-kitchen">
-          <h2>Kitchen</h2>
-          <p>Streamlined for morning coffee, lake snacks, and easy dinners in, with a microwave for simple reheating. There is no oven—when you want flame cooking, use the outdoor fire pit, which has a grate for open-fire grilling.</p>
-        </header>
-        <div
-          class="apex-carousel"
-          data-apex-carousel="kitchen"
-          data-apex-carousel-label="The Apex kitchen"
-        ></div>
-      </div>
-    </section>
-
-    <section class="apex-showcase section-fade" aria-labelledby="apex-room-outdoor">
-      <div class="section-inner">
-        <header class="apex-showcase-room" id="apex-room-outdoor">
-          <h2>Outdoor Space</h2>
-          <p>
-            The Apex sits in Saxton, PA, near Raystown Lake. The outdoor area is built for slow evenings: a fire pit with seating and string lights, a wood-fired hot tub you heat yourself (plan ahead—the water needs time), and a private sauna for a reset between lake time and dinner. Guests have 100% private access—no shared spaces, and no scheduling the sauna, hot tub, or fire pit around anyone else. Two paddleboards are available to rent. Follow posted limits and your guest guide for setup, fuel, and safety.
-          </p>
-        </header>
-        <div
-          class="apex-carousel"
-          data-apex-carousel="outdoor"
-          data-apex-carousel-label="The Apex outdoor space"
-        ></div>
+        <div class="property-room-copy">
+          <article>
+            <h3>Exterior</h3>
+            <p>Modern sleek A-frame with light wood accents and windows peering through to the stunning, private, wooded scenery.</p>
+          </article>
+          <article>
+            <h3>Bedroom</h3>
+            <p>The master bedroom has a king-sized bed—a quiet retreat after lake days, with soft light, comfortable layers, and space to truly switch off.</p>
+          </article>
+          <article>
+            <h3>Bathroom</h3>
+            <p>Clean finishes and thoughtful touches that keep the tiny home feeling spa-simple, not cluttered.</p>
+          </article>
+          <article>
+            <h3>Living Room</h3>
+            <p>Open living space with natural materials, soft light, and views into the trees. In the living area, a pull-out queen sofa opens into a queen bed for two—handy for groups, and separate from the king-sized bed in the master bedroom.</p>
+          </article>
+          <article>
+            <h3>Kitchen</h3>
+            <p>Streamlined for morning coffee, lake snacks, and easy dinners in, with a microwave for simple reheating. There is no oven—when you want flame cooking, use the outdoor fire pit, which has a grate for open-fire grilling.</p>
+          </article>
+          <article>
+            <h3>Outdoor Space</h3>
+            <p>The Apex sits in Saxton, PA, near Raystown Lake. The outdoor area is built for slow evenings: a fire pit with seating and string lights, a wood-fired hot tub you heat yourself (plan ahead—the water needs time), and a private sauna for a reset between lake time and dinner. Guests have 100% private access—no shared spaces, and no scheduling the sauna, hot tub, or fire pit around anyone else. Two paddleboards are available to rent. Follow posted limits and your guest guide for setup, fuel, and safety.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -318,7 +281,7 @@
           <div class="explore-map-sizer">
             <iframe
               class="explore-map-frame"
-              src="/explore-map.html?v=2"
+              src="/explore-map.html?v=3"
               title="Illustrated map of Raystown Lake attractions near Lakewood Reserve"
               loading="lazy"
             ></iframe>
@@ -465,7 +428,13 @@
     "/assets/images/cabins/the-apex/Exterior/apex-exterior-4997.jpg",
     "/assets/images/cabins/the-apex/Exterior/apex-exterior-fire-pit-string-lights.png",
     "/assets/images/cabins/the-apex/Exterior/apex-exterior-compound-overview.png",
-    "/assets/images/cabins/the-apex/Exterior/apex-exterior-hot-tub-firewood.png"
+    "/assets/images/cabins/the-apex/Exterior/apex-exterior-hot-tub-firewood.png",
+    "/assets/images/cabins/the-apex/Exterior/apex-exterior-compound-aerial.png",
+    "/assets/images/cabins/the-apex/Exterior/apex-exterior-wood-fired-hot-tub.png",
+    "/assets/images/cabins/the-apex/Exterior/Photo Apr 26 2026, 2 25 54 PM.jpg",
+    "/assets/images/cabins/the-apex/Exterior/Photo Apr 26 2026, 2 25 55 PM (1).jpg",
+    "/assets/images/cabins/the-apex/Exterior/Photo Apr 26 2026, 2 25 56 PM (1).jpg",
+    "/assets/images/cabins/the-apex/Exterior/Photo Apr 26 2026, 2 25 56 PM (2).jpg"
   ],
   "living-room": [
     "/assets/images/cabins/the-apex/living-room/Photo Apr 26 2026, 2 25 58 PM (1).jpg",
@@ -498,7 +467,11 @@
     "/assets/images/cabins/the-apex/bathroom/Photo Apr 26 2026, 2 26 00 PM.jpg"
   ],
   "outdoor": [
+    "/assets/images/cabins/the-apex/outdoor/apex-outdoor-exterior-8831.jpg",
+    "/assets/images/cabins/the-apex/outdoor/apex-outdoor-exterior-8835.jpg",
     "/assets/images/cabins/the-apex/outdoor/apex-outdoor-exterior-8836.jpg",
+    "/assets/images/cabins/the-apex/outdoor/apex-outdoor-exterior-8837.jpg",
+    "/assets/images/cabins/the-apex/outdoor/apex-outdoor-exterior-8841.jpg",
     "/assets/images/cabins/the-apex/outdoor/apex-outdoor-exterior-8847.jpg",
     "/assets/images/cabins/the-apex/outdoor/apex-outdoor-exterior-8851.jpg",
     "/assets/images/cabins/the-apex/outdoor/apex-outdoor-exterior-8853.jpg",
@@ -517,7 +490,7 @@
   <script src="/js/nav.js?v=2"></script>
   <script src="/js/back-to-top.js"></script>
   <script src="/js/scroll-animations.js"></script>
-  <script src="/js/apex-carousel.js"></script>
+  <script src="/js/property-gallery.js?v=2"></script>
   <script src="/js/property-glance.js"></script>
   <script src="/js/explore-map.js?v=1"></script>
   <script src="/js/guest-reviews.js?v=11"></script>

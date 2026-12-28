@@ -36,7 +36,7 @@
 }
 
 .listing-hero-media {
-  background-image: url("../assets/images/area/adobestock-630727823.jpeg");
+  background-image: url("../assets/images/hero/hero-raystown.png");
   background-size: cover;
   background-position: center;
 }
@@ -49,7 +49,7 @@
 .explore-hero .listing-hero-media {
   background-image:
     linear-gradient(115deg, rgba(36, 45, 41, 0.22), rgba(32, 24, 14, 0.14)),
-    url("../assets/images/area/adobestock-630727823.jpeg");
+    url("../assets/images/hero/hero-raystown.png");
   background-position: center;
 }
 
@@ -529,7 +529,7 @@ body.apex-lightbox-open {
 
 .apex-property-gallery-heading h2 {
   margin: 0;
-  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-family: var(--font-display);
   font-size: clamp(1.85rem, 4.2vw, 2.75rem);
   font-weight: 400;
   line-height: 1.12;
@@ -904,7 +904,7 @@ body.apex-lightbox-open {
   background-color: #1a2220;
   background-image:
     linear-gradient(to bottom, rgba(14, 17, 18, 0.55), rgba(14, 17, 18, 0.75)),
-    url("../assets/images/area/adobestock-431233609.jpeg");
+    url("../assets/images/cabins/the-apex/Exterior/apex-exterior-compound-twilight.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -1368,7 +1368,7 @@ body.cabin-detail-page .cabin-info ul {
 .nearby-areas-page .nearby-hero .listing-hero-media {
   background-image:
     linear-gradient(115deg, rgba(36, 45, 41, 0.42), rgba(22, 28, 26, 0.56)),
-    url("../assets/images/area/adobestock-630727823.jpeg");
+    url("../assets/images/hero/hero-raystown.png");
   background-position: center;
 }
 
@@ -1735,8 +1735,10 @@ a.btn-book:visited {
   color: var(--btn-solid-text);
 }
 
-.site-header.scrolled .nav-links-desktop {
-  display: flex;
+@media (min-width: 768px) {
+  .site-header.scrolled .nav-links-desktop {
+    display: flex;
+  }
 }
 
 #lodgify-search-widget {
@@ -3008,6 +3010,17 @@ main > section.host-trust-bar {
   text-decoration: underline;
 }
 
+.legal-prose .btn {
+  margin: 0.35rem 0.5rem 0.35rem 0;
+}
+
+.legal-prose a.btn,
+.legal-prose a.btn:hover,
+.legal-prose a.btn:visited {
+  color: var(--btn-solid-text);
+  text-decoration: none;
+}
+
 .legal-prose-meta {
   margin: var(--space-lg) 0 0;
   font-size: 0.88rem;
@@ -3082,7 +3095,7 @@ main > section.host-trust-bar {
 .contact-hero .listing-hero-media {
   background-image:
     linear-gradient(115deg, rgba(36, 45, 41, 0.26), rgba(32, 24, 14, 0.18)),
-    url("../assets/images/area/adobestock-431233609.jpeg");
+    url("../assets/images/hero/hero-raystown.png");
   background-position: center;
 }
 
@@ -3096,7 +3109,7 @@ main > section.host-trust-bar {
   background-color: #1a2422;
   background-image:
     linear-gradient(to bottom, rgba(12, 16, 18, 0.5), rgba(12, 16, 18, 0.68)),
-    url("../assets/images/area/adobestock-630727823.jpeg");
+    url("../assets/images/hero/hero-raystown.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -3927,6 +3940,118 @@ body.menu-open .back-to-top {
 
   .explore-feature-item h3 {
     font-size: 1.22rem;
+  }
+}
+
+.property-slideshow {
+  margin-top: var(--space-md);
+  max-width: min(calc(1320px + 6.5rem), 98%);
+  margin-inline: auto;
+}
+
+.property-room-copy h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.property-room-copy p {
+  margin: 0;
+}
+
+.property-slideshow-stage {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(0.2rem, 1.2vw, 0.65rem);
+}
+
+.property-slideshow-figure {
+  margin: 0;
+  background: #1a1f1e;
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.property-slideshow-image {
+  display: block;
+  width: 100%;
+  height: min(72vw, 660px);
+  object-fit: cover;
+  background: #1a1f1e;
+}
+
+.property-slideshow-caption {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  color: #2a2d2e;
+  background: #f6f4f1;
+  font-size: 0.92rem;
+}
+
+.property-slideshow-thumbs {
+  display: flex;
+  gap: 0.45rem;
+  overflow-x: auto;
+  padding: 0.85rem 0 0.2rem;
+  scroll-snap-type: x proximity;
+}
+
+.property-slideshow-thumb {
+  flex: 0 0 auto;
+  width: 4.6rem;
+  height: 3.4rem;
+  padding: 0;
+  border: 2px solid transparent;
+  background: #1a1f1e;
+  cursor: pointer;
+  scroll-snap-align: center;
+}
+
+.property-slideshow-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.property-slideshow-thumb.is-active {
+  border-color: #2a4034;
+}
+
+.property-slideshow-thumb:focus-visible {
+  outline: 2px solid #2a4034;
+  outline-offset: 2px;
+}
+
+.property-room-copy {
+  display: grid;
+  gap: 1.1rem;
+}
+
+@media (min-width: 768px) {
+  .property-slideshow {
+    max-width: min(calc(1180px + 6.5rem), 90%);
+  }
+
+  .property-slideshow-image {
+    height: min(56vw, 620px);
+  }
+
+  .property-room-copy {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem 1.8rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  .property-slideshow {
+    max-width: min(calc(1100px + 6.5rem), 84%);
+  }
+
+  .property-slideshow-image {
+    height: 580px;
   }
 }
 
