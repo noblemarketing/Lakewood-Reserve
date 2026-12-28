@@ -2214,15 +2214,63 @@ main > section.host-trust-bar {
 }
 
 .amenity-item {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   min-width: 0;
+  min-height: 280px;
   text-align: center;
-  padding: 0.6rem 0.85rem;
+  padding: 1.5rem 1rem 1.35rem;
   border: 0;
   border-radius: 0;
   letter-spacing: normal;
   text-transform: none;
   font-size: 1rem;
   font-weight: 300;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fdfaf5;
+}
+
+.amenity-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.amenity-media--lakeside {
+  object-position: 50% 46%;
+}
+
+.amenity-media--comfort {
+  object-position: 62% 52%;
+}
+
+.amenity-media--host {
+  object-position: 50% 72%;
+}
+
+.amenity-media--intention {
+  object-position: 52% 68%;
+}
+
+.amenity-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(18, 26, 22, 0.38) 0%, rgba(18, 26, 22, 0.72) 100%);
+}
+
+.amenity-item-content {
+  position: relative;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2242,7 +2290,7 @@ main > section.host-trust-bar {
 .amenity-icon svg {
   width: 100%;
   height: 100%;
-  stroke: #B59773;
+  stroke: #e2c99a;
   fill: none;
   stroke-width: 1.55;
   stroke-linecap: round;
@@ -2250,18 +2298,40 @@ main > section.host-trust-bar {
 }
 
 .amenity-title {
-  font-size: clamp(1.22rem, 2vw, 1.92rem);
+  font-size: clamp(1.12rem, 1.7vw, 1.55rem);
   line-height: 1.2;
   font-weight: 400;
-  color: #2A2D2E;
+  color: #fdfaf5;
   margin-bottom: 0.25rem;
 }
 
 .amenity-copy {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   line-height: 1.5;
-  color: #555A5B;
+  color: rgba(253, 250, 245, 0.9);
   max-width: 29ch;
+}
+
+@media (max-width: 767px) {
+  .amenity-item {
+    min-height: 230px;
+    padding: 1.05rem 0.7rem 0.95rem;
+  }
+
+  .amenity-icon {
+    width: 1.55rem;
+    height: 1.55rem;
+  }
+
+  .amenity-title {
+    font-size: 1.02rem;
+  }
+
+  .amenity-copy {
+    font-size: 0.76rem;
+    line-height: 1.4;
+    max-width: none;
+  }
 }
 
 .guest-groups {
